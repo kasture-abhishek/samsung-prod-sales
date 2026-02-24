@@ -1,6 +1,4 @@
-<<<<<<< HEAD
 # samsung-prod-sales
-=======
 # 📊 Revenue Prediction using Linear Regression
 
 ## 📌 Overview
